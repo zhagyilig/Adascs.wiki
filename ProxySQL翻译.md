@@ -1,7 +1,7 @@
 # [Configuring-ProxySQL](https://github.com/sysown/proxysql/wiki/Configuring-ProxySQL)
 Oliver Voelker edited this page 22 days ago · 4 revisions
-# Multi layer configuration system
-- 多层配置系统
+- Multi layer configuration system
+> 多层配置系统
 
 
 ProxySQL has a complex yet easy-to-use configuration system suited to serve the following needs:
